@@ -1,0 +1,34 @@
+# Breeth AI Backend Requirements
+# Python 3.8+
+
+# Web Framework
+fastapi
+uvicorn[standard]
+pydantic
+
+# LLM Options (choose one)
+openai  # Option 1: OpenAI (paid)
+groq  # Option 2: Groq (FREE, FAST!)
+huggingface_hub  # Option 3: HuggingFace (free tier available)
+
+# LangGraph for Agentic Behavior
+langgraph
+langchain
+langchain-openai
+langchain-core
+
+# Vector Database - Pinecone
+pinecone
+
+# Caching and Database
+aiosqlite
+
+# CORS support
+python-multipart
+
+# Environment variables
+python-dotenv
+
+# Testing
+requests
+
