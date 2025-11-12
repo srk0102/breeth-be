@@ -98,7 +98,7 @@ async def chat(request: ChatRequest):
             metadata={
                 "agent_type": agent_type,
                 "commands_count": len(extendscript_commands),
-                "has_context": context is not None
+                "has_context": context_dict is not None
             }
         )
         
